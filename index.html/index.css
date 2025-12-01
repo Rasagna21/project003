@@ -1,0 +1,99 @@
+> Dr. Balajee:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Example</title>
+    <style>
+        .container {
+            border: 1px solid black;
+            min-height: 96vh;
+        }
+        .common {
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="id1" class="common"> Division 1 </div>
+        <div id="id2" class="common"> Division 2 </div>
+        <div id="id3" class="common"> Division 3 </div>
+        <div id="id4" class="common"> Division 4 </div>
+        <div id="id5" class="common"> Division 5 </div>
+    </div>
+</body>
+</html>
+
+> Dr. Balajee:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Example</title>
+    <style>
+        .container {
+            border: 1px solid black;
+            min-height: 96vh;
+            width: 96vw;
+            
+           
+        }
+        .common {
+            border: 1px solid red;
+            display: inline-flex;
+            margin: 10px 20px 30px 40px;
+            padding: 10px;
+            border-radius: 10px;
+            color: red;
+            text-shadow: 2px 2px 3px yellow, -2px -2px 3px yellowgreen;
+        }
+
+        div {
+            box-shadow: 6px 6px 8px grey, -6px -6px 8px grey;
+        }
+
+        div:nth-child(even){
+            font-size: 20px;
+            font-weight: 500;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+        }
+
+        div:nth-child(odd){
+            font-size: 30px;
+        }
+        
+        #id1 {
+            background-color: lightblue;
+        }
+        #id2 {
+            background-color: lightgreen;
+        }
+        #id3 {
+            background-color: lightpink;
+        }
+        #id4 {
+            background-color:beige;
+        }
+        #id5 {
+            background-color: lightgoldenrodyellow;
+        }
+        .container .c1 {
+            color: skyblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="id1" class="common c1"> Division 1 </div>
+        <div id="id2" class="common c1"> Division 2 </div>
+        <div id="id3" class="common"> Division 3 </div>
+        <div id="id4" class="common"> Division 4 </div>
+        <div id="id5" class="common"> Division 5 </div>
+    </div>
+    <p class="c1"><b><i>This is a paragraph</i></b></p>
+</body>
+</html>
